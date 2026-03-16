@@ -1,0 +1,12 @@
+xarray
+pandas
+matplotlib
+cartopy
+intake
+intake-esm
+zarr
+fsspec
+gcsfs
+requests
+numpy
+ipykernel
